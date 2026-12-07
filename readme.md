@@ -10,8 +10,6 @@
 .
 ├── learn.py                    # 推荐的训练入口，包含随机种子初始化
 ├── trainer_config_LA.yaml      # LA-RLHF / PPO 训练配置
-├── trainer_config_pebble.yaml  # PEBBLE 训练配置
-├── trainer_config_sac.yaml     # SAC 训练配置
 ├── mlagents/                   # 修改后的训练器、策略和奖励模型
 ├── mlagents_envs/              # 训练端所需的 Python 通信依赖
 ├── requirements.txt            # Python 运行依赖
@@ -97,11 +95,6 @@ $env:LA_ENSEMBLE_SIZE = "1"
 python learn.py trainer_config_LA.yaml --env "PATH_TO_ENV_EXECUTABLE" --run-id la_single_seed0 --seed 0
 ```
 
-版本名中的 `paper-align` 不表示默认参数已经构成完整的论文复现设置。请结合实验设定检查 YAML、`Cfg` 与环境变量，并随实验记录这些设置。
-
-## 验证范围
-
-发布整理仅调整目录和安装元数据，保留训练算法与配置内容。训练入口和配置解析经过本机现有 Python 环境的检查；未在全新环境中完成依赖安装验证，也未运行完整训练。
 
 ## 第三方代码
 
