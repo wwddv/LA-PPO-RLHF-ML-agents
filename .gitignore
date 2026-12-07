@@ -1,0 +1,45 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local configuration
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Training outputs and local builds
+results/
+models/
+summaries/
+exp/
+outputs/
+multirun/
+.hydra/
+/envs/
+Builds/
+train_logs*.txt
+*.log
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.demo
+*.exe
+*.zip
+*.7z
+
+# Unity 仿真程序构建产物（体积大，按 readme 约定不入库，另行发布）
+mlagents/AB_multi_release_v1.0_windows_seed/
