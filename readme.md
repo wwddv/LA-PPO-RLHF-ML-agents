@@ -98,4 +98,4 @@ python learn.py trainer_config_LA.yaml --env "PATH_TO_ENV_EXECUTABLE" --run-id l
 
 ## 第三方代码
 
-`mlagents/` 和 `mlagents_envs/` 基于 Unity Technologies 的 ML-Agents Toolkit，并含本项目修改。上游 Apache-2.0 许可文本及版权声明见 [THIRD_PARTY_LICENSES/ML-Agents.txt](THIRD_PARTY_LICENSES/ML-Agents.txt)。该文件说明上游代码许可，不替本项目新增代码另行指定许可。
+`mlagents/` 和 `mlagents_envs/` 基于 Unity Technologies 的 ML-Agents Toolkit，并含本项目修改。
