@@ -55,15 +55,6 @@ python learn.py trainer_config_LA.yaml --env "PATH_TO_ENV_EXECUTABLE" --run-id l
 
 该入口会初始化 Python、NumPy 和 PyTorch 的随机种子；指定种子不意味着所有硬件及运行条件下都能得到完全一致的结果。
 
-其他训练器配置：
-
-```powershell
-python learn.py trainer_config_sac.yaml --env "PATH_TO_ENV_EXECUTABLE" --run-id sac_seed0 --seed 0 --results-dir results
-python learn.py trainer_config_pebble.yaml --env "PATH_TO_ENV_EXECUTABLE" --run-id pebble_seed0 --seed 0 --results-dir results
-```
-
-这些命令切换训练器配置，但仍使用本仓库修改后的共用模块；本仓库未对它们给出独立的基线复现保证。
-
 从已有结果恢复时，沿用原配置、`--run-id`、`--seed` 和结果目录，并添加 `--resume`。训练结果默认写入 `results/<run-id>/`。查看 TensorBoard：
 
 ```powershell
