@@ -1,4 +1,4 @@
-# LA-RLHF (paper-alignv4c)
+# LA-PPO-RLHF
 
 基于 Unity ML-Agents 0.30.0 修改的 LA-RLHF 训练代码，包含 PPO 策略训练、学习奖励模型和偏好标签处理，以及 SAC / PEBBLE 训练器与配置。
 
